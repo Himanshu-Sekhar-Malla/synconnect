@@ -1,0 +1,6 @@
+Flask
+python-dotenv
+Werkzeug
+requests
+supabase==2.25.1
+
